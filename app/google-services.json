@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917581479891",
+    "project_id": "careerbee1",
+    "storage_bucket": "careerbee1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917581479891:android:cddbd02df367b9c14ab926",
+        "android_client_info": {
+          "package_name": "com.example.careerbee1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCb78Px8XMxgygjATW4PCLNNF4wJPzUeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

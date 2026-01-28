@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:scrollbars="none"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CareerBee"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="#1B5E20"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="16dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Privacy Policy"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="16dp"/>
+
+        <!-- Privacy Policy Content -->
+        <TextView
+            android:id="@+id/tvPrivacyContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins"
+            android:justificationMode="inter_word"
+            android:lineSpacingExtra="4dp"
+            android:scrollbars="vertical"
+            android:text="Welcome to CareerBee Privacy Policy\n\n
+CareerBee values your privacy and is committed to protecting your personal information. By using our app, you agree to the collection, storage, and use of your data as described below.\n\n
+1. Information Collection\n
+- We collect personal information such as your name, email, phone number, educational details, work experience, and resumes.\n
+- This information is collected to provide you with personalized career services and job opportunities.\n\n
+2. Data Storage\n
+- All user data, including uploaded resumes and profile information, is securely stored on Firebase Realtime Database and Firebase Storage.\n
+- We use Firebase security measures to ensure data integrity and confidentiality.\n\n
+3. Data Security\n
+- Your data is encrypted and protected using Firebase security rules.\n
+- Only authorized personnel and services can access your data.\n
+- CareerBee does not share your personal information or resumes with third parties without your consent.\n\n
+4. User Rights\n
+- You have the right to access, update, or delete your personal information at any time.\n
+- You can delete your account and all associated data through the app settings.\n
+- You can update your profile information anytime to keep it accurate.\n\n
+5. Use of Analytics\n
+- CareerBee may use analytics tools to improve app performance and user experience.\n
+- Analytics data does not personally identify you and is used solely for app optimization.\n\n
+6. Cookies and Tracking\n
+- The app does not use personal tracking cookies.\n
+- Any analytics or usage tracking is anonymized and only used for performance improvement.\n\n
+7. Amendments\n
+- We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements.\n
+- Continued use of CareerBee constitutes acceptance of the updated Privacy Policy.\n\n
+8. Contact Us\n
+- If you have any questions or concerns about your privacy or data, you can contact us at support@careerbee.com or through the app support section.\n\n
+By using CareerBee, you acknowledge that you have read, understood, and agreed to this Privacy Policy."
+            android:textColor="#333333"
+            android:textIsSelectable="true"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

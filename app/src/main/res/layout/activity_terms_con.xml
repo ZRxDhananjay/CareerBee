@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:scrollbars="none"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CareerBee"
+            android:textColor="#1B5E20"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="16dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terms and Conditions"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="16dp"/>
+
+        <!-- Terms Content -->
+        <TextView
+            android:fontFamily="@font/poppins"
+            android:id="@+id/tvTermsContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textIsSelectable="true"
+            android:justificationMode="inter_word"
+            android:text="Welcome to CareerBee. By using our mobile application, you agree to comply with and be bound by the following terms and conditions. Please read them carefully.\n\n
+1. Accurate Information Requirement\n
+All users of CareerBee are required to provide accurate, complete, and up-to-date information when creating an account, uploading resumes, or submitting any career-related data. Users must ensure that:\n
+- Personal details, education history, work experience, and contact information are correct.\n
+- All uploaded resumes, cover letters, and documents are authentic and belong to the user.\n
+- Any false, misleading, or fraudulent information may result in account suspension, deletion, or legal action where applicable.\n\n
+2. Resume Uploads and Storage\n
+By using CareerBee, users consent to upload their resumes and career documents to Google Drive via the app’s integrated system. Users acknowledge and agree that:\n
+- All uploads will be automatically stored on Google Drive under CareerBee’s designated folder system.\n
+- No additional permission is required from the user beyond their initial account registration.\n
+- Users are responsible for ensuring that the content they upload complies with applicable laws, copyrights, and privacy regulations.\n
+- CareerBee is not liable for any unauthorized access to files uploaded to Google Drive. Users are encouraged to maintain secure passwords and take necessary precautions.\n\n
+3. Account Security\n
+Users are responsible for maintaining the confidentiality of their account login credentials. Any activity performed under your account will be considered your responsibility. Please report any suspicious or unauthorized activity immediately to CareerBee support.\n\n
+4. User Conduct\n
+By using the app, you agree not to:\n
+- Upload content that is illegal, offensive, or violates third-party rights.\n
+- Attempt to access unauthorized areas of the app or compromise its security.\n
+- Use the app for fraudulent or malicious purposes.\n\n
+5. Intellectual Property\n
+All content within CareerBee, including logos, branding, and software code, is the property of CareerBee or its licensors. Users may not reproduce, distribute, or modify any content without prior written consent.\n\n
+6. Limitation of Liability\n
+While CareerBee strives to provide reliable services, the app and its associated storage systems (Google Drive) are provided 'as is.' CareerBee is not responsible for:\n
+- Any loss of data or documents uploaded by users.\n
+- Unauthorized access, hacking, or third-party breaches.\n
+- Errors, omissions, or inaccuracies in uploaded content.\n\n
+7. Privacy\n
+User information and resumes uploaded to CareerBee are subject to our Privacy Policy, which governs how data is collected, stored, and used. By using the app, you consent to these practices.\n\n
+8. Amendments\n
+CareerBee reserves the right to update or modify these terms at any time without prior notice. Users are encouraged to review the Terms and Conditions periodically. Continued use of the app signifies acceptance of the latest version.\n\n
+9. Governing Law\n
+These Terms and Conditions are governed by the laws of the country in which CareerBee operates. Any disputes arising from these terms shall be subject to the exclusive jurisdiction of local courts.\n\n
+By using CareerBee, you acknowledge that you have read, understood, and agree to these Terms and Conditions."/>
+
+    </LinearLayout>
+</ScrollView>
